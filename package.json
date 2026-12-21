@@ -29,7 +29,8 @@
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
-    "firebase": "^12.3.0",
+    "firebase": "^13.5.1",
+    "framer-motion": "^12.43.0",
     "front-matter": "^4.0.2",
     "js-yaml": "^4.1.0",
     "lucide-react": "^0.545.0",
@@ -83,7 +84,7 @@
     "sharp@0.35.5": true,
     "unrs-resolver@1.11.1": true,
     "fsevents@2.3.3": true,
-    "@firebase/util@1.15.3": true,
+    "@firebase/util@1.15.4": true,
     "protobufjs@7.6.6": true,
     "puppeteer@25.17.0": true,
     "esbuild@0.25.9": true
