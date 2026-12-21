@@ -1,11 +1,11 @@
 name: Deploy Release App
 
-# Do release action on push to main.
-# Change branch name if you have a different release branch.
+# Do release action on push to main or when manually triggered
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 env:
   # Project ID for your GCP Project.
